@@ -1,0 +1,6 @@
+{
+  "name": "NEXTRON",
+  "description": "Free Fire & Roblox ID Marketplace with automated payment verification, real-time order chat, and full admin operations console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
